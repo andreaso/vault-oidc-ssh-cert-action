@@ -50,7 +50,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup Secondary Linters
-        uses: andreaso/setup-secondary-linters@537e600c179acebb04008c58de2b20518ff54aa8 # v0.1
+        uses: andreaso/setup-secondary-linters@62a905725ef427318105bead9c74f9ec4e5a779a # v0.2
 
       - name: Analyze GitHub Actions
         run: zizmor --format=github .
