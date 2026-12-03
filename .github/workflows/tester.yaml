@@ -52,7 +52,7 @@ jobs:
 
       - name: Run self
         id: ssh_cert
-        uses: ./
+        uses: $/
         with:
           vault_server: http://127.0.0.1:8200
           jwt_oidc_backend_path: github-oidc
@@ -67,7 +67,7 @@ jobs:
 
       - name: Run self, with audience conf
         id: ssh_cert_aud
-        uses: ./
+        uses: $/
         with:
           vault_server: http://127.0.0.1:8200
           jwt_audience: a-test-audience
